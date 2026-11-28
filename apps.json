@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "mc-dashboard",
+      "name": "Minecraft-Dashboard",
+      "description": "Web-Panel für mehrere Minecraft-Server: Konsole, Mods, Backups, Spieler, Statistiken.",
+      "repo": "MusamApps/mc-dashboard",
+      "icon": "icons/mc-dashboard.png",
+      "category": "Server",
+      "status": "active",
+      "maintenanceMessage": ""
+    },
+    {
+      "id": "mood-clean",
+      "name": "Mood",
+      "description": "Verschlüsselte Medienbibliothek mit Handy-Zugriff und TikTok-Download.",
+      "repo": "MusamApps/mood-clean",
+      "icon": "icons/mood-clean.png",
+      "category": "Medien",
+      "status": "hidden",
+      "maintenanceMessage": "Mood ist aus du hund"
+    },
+    {
+      "id": "partyquiz",
+      "name": "PartyQuiz",
+      "description": "Quizshow-Spiele mit Kamera-Kacheln für Freunde, per Cloudflare-Tunnel erreichbar.",
+      "repo": "MusamApps/partyquiz",
+      "icon": "icons/partyquiz.png",
+      "category": "Spiele",
+      "status": "active",
+      "maintenanceMessage": ""
+    },
+    {
+      "id": "pirate-chest-tracker",
+      "name": "Pirate Chest Tracker",
+      "description": "Zählt in Fortnite-Replays automatisch deine Truhen und Platzierungen.",
+      "repo": "MusamApps/pirate-chest-tracker",
+      "icon": "icons/pirate-chest-tracker.png",
+      "category": "Spiele",
+      "status": "active",
+      "maintenanceMessage": ""
+    },
+    {
+      "id": "screentime-pc",
+      "name": "ScreenTimePC",
+      "description": "Bildschirmzeit für Windows: Programme, Webseiten und Desktops – alles lokal.",
+      "repo": "MusamApps/screentime-pc",
+      "icon": "icons/screentime-pc.png",
+      "category": "Werkzeuge",
+      "status": "active",
+      "maintenanceMessage": ""
+    },
+    {
+      "id": "vokabel-spiel",
+      "name": "Vokabel-Spiel",
+      "description": "Spanisch-Deutsch-Vokabeln abfragen, live mit Freunden im Browser.",
+      "repo": "MusamApps/vokabel-spiel",
+      "icon": "icons/vokabel-spiel.png",
+      "category": "Lernen",
+      "status": "active",
+      "maintenanceMessage": ""
+    },
+    {
+      "id": "wallpaperapp",
+      "name": "WallpaperApp",
+      "description": "Wallpaper-Wechsler mit 4kwallpapers.com, Bibliothek und Wallpaper des Tages.",
+      "repo": "MusamApps/wallpaperapp",
+      "icon": "icons/wallpaperapp.png",
+      "category": "Werkzeuge",
+      "status": "active",
+      "maintenanceMessage": ""
+    }
+  ]
+}
