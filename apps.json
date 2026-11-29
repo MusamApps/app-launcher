@@ -3,7 +3,7 @@
   "apps": [
     {
       "id": "mc-dashboard",
-      "name": "Minecraft-Dashboard (Benötigt Port Freigabe im Router!)",
+      "name": "Minecraft-Dashboar",
       "description": "Web-Panel für mehrere Minecraft-Server: Konsole, Mods, Backups, Spieler, Statistiken.",
       "repo": "MusamApps/mc-dashboard",
       "icon": "icons/mc-dashboard.png",
