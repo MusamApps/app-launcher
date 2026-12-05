@@ -38,7 +38,7 @@
       "repo": "MusamApps/pirate-chest-tracker",
       "icon": "icons/pirate-chest-tracker.png",
       "category": "Spiele",
-      "status": "hidden",
+      "status": "maintenance",
       "maintenanceMessage": "Pirate Chest Tracker wird gerade gewartet. Installieren, Updates und Starten sind vorübergehend gesperrt."
     },
     {
@@ -58,7 +58,7 @@
       "repo": "MusamApps/vokabel-spiel",
       "icon": "icons/vokabel-spiel.png",
       "category": "Lernen",
-      "status": "active",
+      "status": "hidden",
       "maintenanceMessage": ""
     },
     {
@@ -68,7 +68,7 @@
       "repo": "MusamApps/wallpaperapp",
       "icon": "icons/wallpaperapp.png",
       "category": "Werkzeuge",
-      "status": "active",
+      "status": "hidden",
       "maintenanceMessage": ""
     },
     {
