@@ -70,6 +70,16 @@
       "category": "Werkzeuge",
       "status": "active",
       "maintenanceMessage": ""
+    },
+    {
+      "id": "kurozu",
+      "name": "Kurozu",
+      "description": "Anime & Serien im Netflix-Stil – aniworld und Serienstream mit Profilen, Weiterschauen und Merkliste.",
+      "repo": "MusamApps/kurozu",
+      "icon": "icons/kurozu.png",
+      "category": "Medien",
+      "status": "active",
+      "maintenanceMessage": "Kurozu wird gerade gewartet. Installieren, Updates und Starten sind vorübergehend gesperrt."
     }
   ]
 }
