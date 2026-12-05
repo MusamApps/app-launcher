@@ -14,7 +14,7 @@
     {
       "id": "mood-clean",
       "name": "Mood",
-      "description": "Verschlüsselte Medienbibliothek mit Handy-Zugriff und TikTok-Download.",
+      "description": "",
       "repo": "MusamApps/mood-clean",
       "icon": "icons/mood-clean.png",
       "category": "Medien",
