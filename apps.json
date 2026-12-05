@@ -8,7 +8,7 @@
       "repo": "MusamApps/mc-dashboard",
       "icon": "icons/mc-dashboard.png",
       "category": "Server",
-      "status": "active",
+      "status": "hidden",
       "maintenanceMessage": "Minecraft-Dashboard wird gerade gewartet. Installieren, Updates und Starten sind vorübergehend gesperrt."
     },
     {
